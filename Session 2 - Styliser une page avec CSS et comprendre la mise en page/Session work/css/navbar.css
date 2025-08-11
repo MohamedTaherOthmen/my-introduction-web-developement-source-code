@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+
+body{
+    background-color: lightgray;
+    color: darkslategrey;
+    line-height: 22px;
+}
+
+header{
+    background-color: #333;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 35px;
+}
+
+.logo a{
+    color: rgb(222, 109, 68);
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.3 ease;
+}
+
+.logo a:hover{
+    color: orange;
+}
+
+.nav-links{
+    display: flex;
+    gap: 15px;
+}
+
+.menu{
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+}
+
+.menu li{
+    position:relative;
+}
+
+.menu li a{
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.4s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.menu li a:hover{
+    background-color: orange;
+    color : white;
+    transform: translateY(-2px);
+}
+
+.services .dropdown{
+    position: absolute;
+    list-style: none;
+    top: 100%;
+    left: 0;
+    width:180px;
+    background-color: rgba(92, 88, 81, 0.647);
+    border-radius: 0 0 4px 4px;
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: all 0.5s ease;
+}
+
+.services:hover .dropdown{
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.hamburger{
+    display: none;
+    font-size: 1.8rem;
+    color: orange;
+    cursor: pointer;
+    padding: 8px;
+}
+
+#checkbox_tog{
+    display: none;
+}
+
+@media (max-:768px){
+    .navbar{
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+    }
+
+    .nav-links{
+        width: 100%;
+    }
+
+    .menu{
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 0;
+    }
+
+    .menu li{
+        width: 100%;
+        text-align: center;
+    }    
+
+    .menu li a{
+        padding: 1rem;
+        justify-content: center;
+    }
+
+    .hamburger{
+        display: block;
+        position: absolute;
+        top: 1rem;
+        right : 1rem;
+    }
+
+    #checkbox_tog:checked ~.menu{
+        display: flex;
+    }
+
+    .services .dropdown{
+        width: 100%;
+        display: none;
+        border-radius: 0;
+        position: static;
+    }
+
+    .services:hover .dropdown{
+        display: none;
+    }
+}

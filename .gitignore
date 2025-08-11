@@ -1,0 +1,10 @@
+# Ignore specific installer files
+mysql-installer-community-8.0.43.0.msi
+mysql-workbench-community-8.0.43-winx64.msi
+Plan Formation d'Initiation Web Developement.pdf
+xampp-windows-x64-8.0.30-0-VS16-installer.exe
+
+Session\ 4\ -\ Découvrir\ MySQL\ et\ PHP/Session\ 4_\ MySQL\ and\ PHP.pdf
+Session\ 3\ -\ Découvrir\ la\ programmation\ avec\ JavaScript/Session3_Découvrir_la_programmation_avec_JavaScript.pdf
+Session\ 2\ -\ Styliser\ une\ page\ avec\ CSS\ et\ comprendre\ la\ mise\ en\ page/Session2_Styliser_une_page_avec_CSS_et_comprendre_la_mise_en_page.pdf
+Session\ 1\ -\ Comprendre\ les\ bases\ du\ web\ et\ maîtriser\ la\ structure\ HTML/Session1_Comprendre_les_bases_du_web_et_maîtriser_la_structure_HTML.pdf

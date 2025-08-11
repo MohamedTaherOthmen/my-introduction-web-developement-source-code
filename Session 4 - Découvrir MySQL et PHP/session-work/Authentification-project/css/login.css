@@ -1,0 +1,73 @@
+/* ===== GLOBAL RESET & BASE STYLES ===== */
+/* Reset all default margins and paddings, set consistent box model */
+* {
+    margin: 0;          /* Remove default margin */
+    padding: 0;         /* Remove default padding */
+    box-sizing: border-box; /* Include padding/border in element's total width/height */
+    font-family: Arial, sans-serif; /* Set default font */
+}
+    
+/* ===== PAGE LAYOUT ===== */
+/* Center the login container vertically and horizontally */
+body {
+    background-color: #f5f5f5; /* Light gray background */
+    display: flex;             /* Enable flexbox layout */
+    justify-content: center;   /* Center horizontally */
+    align-items: center;      /* Center vertically */
+    height: 100vh;           /* Full viewport height */
+}
+
+/* ===== LOGIN CONTAINER STYLES ===== */
+.login-container {
+    background: white;       /* White background for form */
+    padding: 2rem;           /* Internal spacing */
+    border-radius: 8px;      /* Rounded corners */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    width: 100%;            /* Full width of parent */
+    max-width: 400px;       /* But never wider than 400px */
+}
+
+/* ===== HEADING STYLES ===== */
+.login-container h1 {
+    text-align: center;     /* Center the heading */
+    margin-bottom: 1.5rem;  /* Space below heading */
+    color: #333;            /* Dark gray text color */
+}
+
+/* ===== INPUT FIELD STYLES ===== */
+.input-group {
+    margin-bottom: 1rem;    /* Space between input groups */
+}
+
+/* Style for all text inputs */
+.input-group input {
+    width: 100%;           /* Full width of container */
+    padding: 0.8rem;       /* Comfortable internal spacing */
+    border: 1px solid #ddd; /* Light gray border */
+    border-radius: 4px;    /* Slightly rounded corners */
+    font-size: 1rem;       /* Standard font size */
+}
+
+/* Style when input is focused (clicked/tabbed into) */
+.input-group input:focus {
+    outline: none;         /* Remove default browser outline */
+    border-color: #4a90e2; /* Change border to blue when focused */
+}
+
+/* ===== BUTTON STYLES ===== */
+.login-btn {
+    width: 100%;           /* Full width of container */
+    padding: 0.8rem;       /* Matching input field height */
+    background-color: #4a90e2; /* Blue background */
+    color: white;          /* White text */
+    border: none;          /* No border */
+    border-radius: 4px;    /* Matching input field corners */
+    font-size: 1rem;       /* Matching input field size */
+    cursor: pointer;       /* Show pointer cursor on hover */
+    transition: background-color 0.3s; /* Smooth color transition */
+}
+
+/* Button hover state */
+.login-btn:hover {
+    background-color: #3a7bc8; /* Slightly darker blue on hover */
+}

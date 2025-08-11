@@ -1,0 +1,118 @@
+/* ===== BASE RESET & GLOBAL STYLES ===== */
+/* Reset default browser styles and set base font */
+* {
+    margin: 0;          /* Remove default margin */
+    padding: 0;         /* Remove default padding */
+    box-sizing: border-box; /* Include padding/border in element dimensions */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Modern font stack */
+}
+
+/* ===== BODY LAYOUT ===== */
+/* Center the signup form in the viewport */
+body {
+    background-color: #f8f9fa; /* Light gray background */
+    display: flex;
+    justify-content: center; /* Horizontal centering */
+    align-items: center;     /* Vertical centering */
+    min-height: 100vh;      /* Full viewport height */
+    padding: 20px;          /* Add breathing room on small screens */
+}
+
+/* ===== SIGNUP CONTAINER ===== */
+/* Card-style container for the signup form */
+.signup-container {
+    background: #ffffff;    /* Pure white background */
+    padding: 2.5rem;       /* 40px internal spacing */
+    border-radius: 10px;   /* Slightly rounded corners */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Subtle shadow */
+    width: 100%;          /* Responsive width */
+    max-width: 450px;     /* Maximum width on larger screens */
+}
+
+/* ===== FORM HEADING ===== */
+.signup-container h1 {
+    text-align: center;
+    margin-bottom: 2rem;  /* 32px space below heading */
+    color: #2c3e50;      /* Dark blue-gray for better readability */
+    font-weight: 600;    /* Semi-bold weight */
+}
+
+/* ===== INPUT FIELD STYLES ===== */
+.input-group {
+    margin-bottom: 1.25rem; /* 20px space between fields */
+    position: relative;    /* For potential icons/validation */
+}
+
+.input-group input {
+    width: 100%;
+    padding: 0.875rem 1rem; /* 14px top/bottom, 16px left/right */
+    border: 1px solid #e0e0e0; /* Light gray border */
+    border-radius: 6px;    /* Slightly rounded corners */
+    font-size: 1rem;      /* 16px base size */
+    transition: all 0.3s ease; /* Smooth transitions */
+}
+
+/* Input focus state */
+.input-group input:focus {
+    outline: none;        /* Remove default outline */
+    border-color: #4a90e2; /* Blue border when focused */
+    box-shadow: 0 0 0 2px rgba(74, 144, 226, 0.2); /* Subtle glow */
+}
+
+/* ===== SIGNUP BUTTON ===== */
+.signup-btn {
+    width: 100%;
+    padding: 0.875rem;    /* Matching input field height */
+    background-color: #4CAF50; /* Green background */
+    color: white;
+    border: none;
+    border-radius: 6px;   /* Consistent with input fields */
+    font-size: 1rem;
+    font-weight: 500;     /* Medium weight */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 0.5rem;   /* 8px space above button */
+}
+
+/* Button hover state */
+.signup-btn:hover {
+    background-color: #3e8e41; /* Darker green */
+    transform: translateY(-1px); /* Slight lift effect */
+}
+
+/* Button active state */
+.signup-btn:active {
+    transform: translateY(0); /* Reset lift when clicked */
+}
+
+/* ===== LOGIN LINK ===== */
+.login-link {
+    text-align: center;
+    margin-top: 1.5rem;   /* 24px space above link */
+    color: #7f8c8d;      /* Medium gray color */
+    font-size: 0.9375rem; /* 15px */
+}
+
+.login-link a {
+    color: #4a90e2;      /* Matching the focus color */
+    text-decoration: none;
+    font-weight: 500;    /* Medium weight */
+    transition: color 0.2s;
+}
+
+.login-link a:hover {
+    color: #3a7bc8;      /* Darker blue on hover */
+    text-decoration: underline;
+}
+
+/* ===== RESPONSIVE ADJUSTMENTS ===== */
+@media (max-width: 480px) {
+    .signup-container {
+        padding: 1.75rem; /* Smaller padding on mobile */
+    }
+    
+    .signup-container h1 {
+        font-size: 1.5rem; /* Slightly smaller heading */
+        margin-bottom: 1.5rem;
+    }
+}

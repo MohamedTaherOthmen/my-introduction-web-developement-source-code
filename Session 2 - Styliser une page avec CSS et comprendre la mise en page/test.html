@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Layout Project</title>
+    <style>
+        /* CSS Reset - removes default margins/padding */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box; /* includes padding in width calculations */
+        }
+
+        /* Base styles for all screen sizes */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+
+        /* Full-width header */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            width: 100%;
+        }
+
+        /* Main container - controls overall width */
+        .container {
+            width: 100%;
+            padding: 1rem;
+            margin: 0 auto;
+        }
+
+        /* Default layout - single column on small screens */
+        .content-area {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .main-content {
+            background-color: white;
+            padding: 1rem;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .sidebar {
+            background-color: #ecf0f1;
+            padding: 1rem;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Medium screens (tablets, 768px and up) */
+        @media (min-width: 768px) {
+            .container {
+                max-width: 720px; /* Limits width on medium screens */
+            }
+            
+            .content-area {
+                flex-direction: row; /* Side by side layout */
+            }
+            
+            .main-content {
+                flex: 2; /* Takes 2/3 of space */
+            }
+            
+            .sidebar {
+                flex: 1; /* Takes 1/3 of space */
+            }
+        }
+
+        /* Large screens (desktops, 992px and up) */
+        @media (min-width: 992px) {
+            .container {
+                max-width: 960px; /* Wider container for desktops */
+            }
+        }
+
+        /* Extra large screens (1200px and up) */
+        @media (min-width: 1200px) {
+            .container {
+                max-width: 1140px; /* Maximum width for very large screens */
+            }
+        }
+
+        /* Screen size indicator for demonstration */
+        .screen-size {
+            position: fixed;
+            bottom: 10px;
+            right: 10px;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Responsive Layout Project</h1>
+        <p>Resize your browser to see the layout changes</p>
+    </header>
+
+    <div class="container">
+        <div class="content-area">
+            <main class="main-content">
+                <h2>Main Content Area</h2>
+                <p>This is the primary content of your page. On small screens it will appear full width, on medium screens it will take 2/3 of the width, and on large screens it will be contained within a maximum width container.</p>
+                <p>The layout changes are controlled by CSS media queries that detect the screen width and apply different styles accordingly.</p>
+            </main>
+
+            <aside class="sidebar">
+                <h3>Sidebar</h3>
+                <p>This is supplementary content. On small screens it appears below the main content, but on wider screens it appears to the side.</p>
+            </aside>
+        </div>
+    </div>
+
+    <div class="screen-size" id="screenSizeIndicator">
+        Screen Size: <span id="currentSize">Calculating...</span>
+    </div>
+
+    <script>
+        // JavaScript to display current screen size (for demonstration only)
+        function updateScreenSize() {
+            const width = window.innerWidth;
+            let sizeCategory;
+            
+            if (width < 768) sizeCategory = "Small (Mobile)";
+            else if (width < 992) sizeCategory = "Medium (Tablet)";
+            else if (width < 1200) sizeCategory = "Large (Desktop)";
+            else sizeCategory = "Extra Large (Wide Desktop)";
+            
+            document.getElementById('currentSize').textContent = 
+                `${width}px - ${sizeCategory}`;
+        }
+        
+        // Update on load and when resized
+        window.addEventListener('load', updateScreenSize);
+        window.addEventListener('resize', updateScreenSize);
+    </script>
+</body>
+</html>
